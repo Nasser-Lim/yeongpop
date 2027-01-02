@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T09:39:00+09:00",
+  "updated_at": "2027-01-02T16:33:57+09:00",
   "items": {
     "d6eac968ed603b26a249065f4109dc53": [
       "문래청소년센터 AR스포츠 B반은 1월 5~21일 화·목 오전 11시에 열리는 50분 수업입니다.",
@@ -137,5 +137,35 @@
       "초등학생 21명이 직접 그림책을 출간한 소식에서, 글쓰기를 어려워하는 우리 아이와 시작할 작은 방법을 찾아봤어요.",
       "집에서 한 장면을 만드는 질문과 신길도서관 그림책 수업의 학년·일정·신청 조건을 브리핑에서 확인해보세요."
     ]
+  },
+  "dangseo_eligible": {
+    "d6eac968ed603b26a249065f4109dc53": true,
+    "3bcd23cd9149fff4a5d1b7a140ebe565": true,
+    "67be17f01ff9b82a2155216a63500e44": false,
+    "news-2026-12-29": true,
+    "0d58a30a681949fe4e7cbe5abc8f39fa": true,
+    "47504817daff331f6cfd7abc38857086": true,
+    "befbff2184534132b6813028428dbc60": true,
+    "35f805b95aaa3b8ff4988979695ddd2b": true,
+    "898d9d0ffebb536941dd08a42f99ecb9": true,
+    "14025932221072f91f8f810d5067350f": true,
+    "b6778bd1a08fa7cd2c8b349af9a484f2": true,
+    "86dab72c115ed9d58508f17ae2f7c7be": true,
+    "2ce7be3fe3f025788280d52c609bca3c": true,
+    "e94abc510d476d8c5a15c779938aa19c": true,
+    "3ec3145d3cf09bc5072833df30d82038": true,
+    "b8bd936a85d633c0d9e4126b9a8c1df9": false,
+    "73ea183fa608f00627b609cc9911a970": true,
+    "c9c706b426a41ff28029b35f77916c58": true,
+    "64b191ea308ebd123e6244ef2bec7b36": true,
+    "dd2e6df41d9b96c85d2771870f98c861": true,
+    "d06eda13d72f6cc4219dab914c190788": true,
+    "6dc81c7f68f379c4e4721e4142a8fd64": true,
+    "d0d7db76930ee0d5b985d0508b6992d2": false,
+    "1659db394c31d65526ab1673ff19d7af": false,
+    "5b6f3e390a8ab8f014c78b75f8268a6c": false,
+    "news-2026-12-30": true,
+    "news-2026-12-31": false,
+    "news-2027-01-01": true
   }
 }
