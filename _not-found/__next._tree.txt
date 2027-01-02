@@ -1,4 +1,4 @@
 :HL["/yeongpop/_next/static/chunks/1dbqk56jfg_3k.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"lYDJHG0FPy3_vt9zz4zIC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"OD1KF2k5VutgFCpY_QYLF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
